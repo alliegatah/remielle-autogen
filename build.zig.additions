@@ -1,0 +1,51 @@
+// remielle-autogen build steps.
+//
+// Paste this block inside `pub fn build(b: *Build) void`, after the `serve-all`
+// step (or anywhere before the end of the function). It relies on the `rmio`
+// and `rmpb` modules that build.zig already defines.
+
+    const edit_save_exe = b.addExecutable(.{
+        .name = "edit-save",
+        .root_module = b.createModule(.{
+            .root_source_file = b.path("edit_save.zig"),
+            .imports = &.{
+                .{ .name = "rmio", .module = rmio },
+                .{ .name = "rmpb", .module = rmpb },
+            },
+            .target = target,
+            .optimize = optimize,
+        }),
+    });
+    b.step("edit-save", "edit USD_666.bin").dependOn(&b.addRunArtifact(edit_save_exe).step);
+
+    const dump_save_exe = b.addExecutable(.{
+        .name = "dump-save",
+        .root_module = b.createModule(.{
+            .root_source_file = b.path("dump_save.zig"),
+            .imports = &.{
+                .{ .name = "rmio", .module = rmio },
+                .{ .name = "rmpb", .module = rmpb },
+            },
+            .target = target,
+            .optimize = optimize,
+        }),
+    });
+    const dump_save_run = b.addRunArtifact(dump_save_exe);
+    if (b.args) |args| dump_save_run.addArgs(args);
+    b.step("dump-save", "dump a PlayerSave to stdout").dependOn(&dump_save_run.step);
+
+    const gen_save_exe = b.addExecutable(.{
+        .name = "gen-save",
+        .root_module = b.createModule(.{
+            .root_source_file = b.path("gen_save.zig"),
+            .imports = &.{
+                .{ .name = "rmio", .module = rmio },
+                .{ .name = "rmpb", .module = rmpb },
+            },
+            .target = target,
+            .optimize = optimize,
+        }),
+    });
+    const gen_save_run = b.addRunArtifact(gen_save_exe);
+    if (b.args) |args| gen_save_run.addArgs(args);
+    b.step("gen-save", "generate USD_666.bin from autogen_data.zig").dependOn(&gen_save_run.step);

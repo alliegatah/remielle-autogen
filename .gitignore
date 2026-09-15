@@ -1,0 +1,14 @@
+# Generated output / personal saves
+USD_666.bin
+USD_666.bin.bak
+
+# Remielle build artifacts
+zig-out/
+.zig-cache/
+
+# Personal server save (if this repo is copied into a checkout)
+Persistent/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,441 @@
+{
+  "workingDirectory": "C:\\Users\\Allie\\Downloads\\remielle",
+  "uid": "666",
+  "baseCommand": "zig build ctl --",
+  "darkMode": true,
+  "avatars": {
+    "Roxy": 1621,
+    "Claret": 1611,
+    "Sigrid": 1591,
+    "Remielle": 1581,
+    "Norma": 1571,
+    "Velina": 1561,
+    "Pyrois": 1551,
+    "Promeia": 1541,
+    "Starlight - Billy": 1531,
+    "Cissia": 1521,
+    "Nangong Yu": 1511,
+    "Aria": 1501,
+    "Sunna": 1491,
+    "Dialyn": 1481,
+    "Banyue": 1471,
+    "Seed": 1461,
+    "Lucia": 1451,
+    "Manato": 1441,
+    "Ye Shunguang": 1431,
+    "Pan Yinhu": 1421,
+    "Yuzuha": 1411,
+    "Alice": 1401,
+    "Ju Fufu": 1391,
+    "Soldier 0 - Anby": 1381,
+    "Yixuan": 1371,
+    "Trigger": 1361,
+    "Pulchra": 1351,
+    "Zhao": 1341,
+    "Vivian": 1331,
+    "Evelyn": 1321,
+    "Astra Yao": 1311,
+    "Orphie & Magus": 1301,
+    "Hugo": 1291,
+    "Piper": 1281,
+    "Seth": 1271,
+    "Jane": 1261,
+    "Qingyi": 1251,
+    "Zhu Yuan": 1241,
+    "Yanagi": 1221,
+    "Rina": 1211,
+    "Harumasa": 1201,
+    "Ellen": 1191,
+    "Grace": 1181,
+    "Burnice": 1171,
+    "Lighter": 1161,
+    "Lucy": 1151,
+    "Lycaon": 1141,
+    "Soukaku": 1131,
+    "Ben": 1121,
+    "Anton": 1111,
+    "Koleda": 1101,
+    "Miyabi": 1091,
+    "Billy": 1081,
+    "Caesar": 1071,
+    "Corin": 1061,
+    "Yidhari": 1051,
+    "Soldier 11": 1041,
+    "Nicole": 1031,
+    "Nekomata": 1021,
+    "Anby": 1011
+  },
+  "weapons": {
+    "Roxy's Signature": 14162,
+    "Crimson Thirst": 14161,
+    "Knight's Extolment": 14159,
+    "Poem of the Empty Feather Return": 14158,
+    "Chief Sidekick": 14157,
+    "Joyau Dore": 14156,
+    "Sol Exuvia": 14155,
+    "Frostfall Sickle": 14154,
+    "Starlight Rider Faceplate": 14153,
+    "Serpentine Seeker": 14152,
+    "Neon Fantasies": 14151,
+    "Angel in the Shell": 14150,
+    "Thoughtbop": 14149,
+    "Yesterday Calls": 14148,
+    "Wrathful Vajra": 14147,
+    "Cordis Germina": 14146,
+    "Dreamlit Hearth": 14145,
+    "Cloudcleave Radiance": 14143,
+    "Metanukimorphosis": 14141,
+    "Practiced Perfection": 14140,
+    "Roaring Fur-nace": 14139,
+    "Severed Innocence": 14138,
+    "Qingming Birdcage": 14137,
+    "Spectral Gaze": 14136,
+    "Half-Sugar Bunny": 14134,
+    "Flight of Fancy": 14133,
+    "Heartstring Nocturne": 14132,
+    "Elegant Vanity": 14131,
+    "Bellicose Blaze": 14130,
+    "Myriad Eclipse": 14129,
+    "Sharpened Stinger": 14126,
+    "Ice-Jade Teapot": 14125,
+    "Riot Suppressor Mark VI": 14124,
+    "Timeweaver": 14122,
+    "Weeping Cradle": 14121,
+    "Zanshin Herb Case": 14120,
+    "Deep Sea Visitor": 14119,
+    "Fusion Compiler": 14118,
+    "Flamemaker Shaker": 14117,
+    "Blazing Laurel": 14116,
+    "The Restrained": 14114,
+    "Hellfire Gears": 14110,
+    "Hailstorm Shrine": 14109,
+    "Tusks of Fury": 14107,
+    "Kraken's Cradle": 14105,
+    "The Brimstone": 14104,
+    "Steel Cushion": 14102,
+    "Six Shooter": 14003,
+    "Unfettered Game Ball": 14002,
+    "Cannon Rotor": 14001,
+    "Grill O'Wisp": 13144,
+    "Tremor Trigram Vessel": 13142,
+    "Box Cutter": 13135,
+    "Roaring Ride": 13128,
+    "Peacekeeper - Specialized": 13127,
+    "Kaboom the Cannon": 13115,
+    "Bashful Demon": 13113,
+    "Big Cylinder": 13112,
+    "Drill Rig - Red Axis": 13111,
+    "Starlight Engine Replica": 13108,
+    "Housekeeper": 13106,
+    "The Vault": 13103,
+    "Demara Battery Mark II": 13101,
+    "The Simmering Pot": 13020,
+    "Cauldron of Clarity": 13019,
+    "Boisterous Echoes": 13018,
+    "Reel Projector": 13016,
+    "Marcato Desire": 13015,
+    "Radiowave Journey": 13014,
+    "Gilded Blossom": 13013,
+    "Puzzle Sphere": 13012,
+    "Spring Embrace": 13011,
+    "Bunny Band": 13010,
+    "Electro-Lip Gloss": 13009,
+    "Weeping Gemini": 13008,
+    "Original Transmorpher": 13007,
+    "Precious Fossilized Core": 13006,
+    "Steam Oven": 13005,
+    "Starlight Engine": 13004,
+    "Rainforest Gourmet": 13003,
+    "Slice of Time": 13002,
+    "Street Superstar": 13001,
+    "[Cinder] Cobalt": 12015,
+    "[Identity] Inflection": 12014,
+    "[Identity] Base": 12013,
+    "[Magnetic Storm] Charlie": 12012,
+    "[Magnetic Storm] Bravo": 12011,
+    "[Magnetic Storm] Alpha": 12010,
+    "[Vortex] Hatchet": 12009,
+    "[Vortex] Arrow": 12008,
+    "[Vortex] Revolver": 12007,
+    "[Reverb] Mark III": 12006,
+    "[Reverb] Mark II": 12005,
+    "[Reverb] Mark I": 12004,
+    "[Lunar] Noviluna": 12003,
+    "[Lunar] Decrescent": 12002,
+    "[Lunar] Pleniluna": 12001
+  },
+  "hadal": [
+    {
+      "name": "Deadly Assault Trials 1",
+      "type": "boss_challenge_trial_1"
+    },
+    {
+      "name": "Deadly Assault Trials 2",
+      "type": "boss_challenge_trial_2"
+    },
+    {
+      "name": "Deadly Assault Trials 3",
+      "type": "boss_challenge_trial_3"
+    },
+    {
+      "name": "Deadly Assault Adversity 1",
+      "type": "boss_challenge_adversity_1"
+    },
+    {
+      "name": "Deadly Assault Adversity 2",
+      "type": "boss_challenge_adversity_2"
+    },
+    {
+      "name": "Deadly Assault Adversity 3",
+      "type": "boss_challenge_adversity_3"
+    },
+    {
+      "name": "Deadly Assault Adversity 4",
+      "type": "boss_challenge_adversity_4"
+    },
+    {
+      "name": "Critical Node 1",
+      "type": "hadal_zone_scheduled_1"
+    },
+    {
+      "name": "Critical Node 2",
+      "type": "hadal_zone_scheduled_2"
+    },
+    {
+      "name": "Critical Node 3",
+      "type": "hadal_zone_scheduled_3"
+    },
+    {
+      "name": "Stable Node",
+      "type": "hadal_zone_stable"
+    },
+    {
+      "name": "Ambush Node",
+      "type": "hadal_zone_ambush"
+    },
+    {
+      "name": "Disputed Node",
+      "type": "hadal_zone_defensive"
+    }
+  ],
+  "disks": {
+    "Astral Voice": 328,
+    "Branch & Blade Song": 327,
+    "Bunny in Wonderland": 337,
+    "Chaos Jazz": 318,
+    "Chaotic Metal": 323,
+    "Dawn's Bloom": 333,
+    "Fanged Metal": 326,
+    "Feathered Fate": 341,
+    "Freedom Blues": 313,
+    "Hormone Punk": 314,
+    "Inferno Metal": 322,
+    "King of the Summit": 332,
+    "Moonlight Lullaby": 334,
+    "Notes From the Chained": 338,
+    "Phaethon's Melody": 330,
+    "Polar Metal": 325,
+    "Proto Punk": 319,
+    "Puffer Electro": 311,
+    "Shadow Harmony": 329,
+    "Shining Aria": 336,
+    "Shockstar Disco": 312,
+    "Soul Rock": 315,
+    "Swing Jazz": 316,
+    "The Sky Ablaze": 340,
+    "Thorned Rose": 342,
+    "Thunder Metal": 324,
+    "White Water Ballad": 335,
+    "Woodpecker Electro": 310,
+    "Wuthering Salon": 339,
+    "Yunkui Tales": 331
+  },
+  "stats": [
+    {
+      "name": "Flat HP",
+      "id": 11103,
+      "slots": [
+        1
+      ],
+      "mainValue": 550,
+      "subValue": 112
+    },
+    {
+      "name": "HP%",
+      "id": 11102,
+      "slots": [
+        4,
+        5,
+        6
+      ],
+      "mainValue": 750,
+      "subValue": 300
+    },
+    {
+      "name": "Flat ATK",
+      "id": 12103,
+      "slots": [
+        2
+      ],
+      "mainValue": 79,
+      "subValue": 19
+    },
+    {
+      "name": "ATK%",
+      "id": 12102,
+      "slots": [
+        4,
+        5,
+        6
+      ],
+      "mainValue": 750,
+      "subValue": 300
+    },
+    {
+      "name": "Flat DEF",
+      "id": 13103,
+      "slots": [
+        3
+      ],
+      "mainValue": 46,
+      "subValue": 15
+    },
+    {
+      "name": "DEF%",
+      "id": 13102,
+      "slots": [
+        4,
+        5,
+        6
+      ],
+      "mainValue": 1200,
+      "subValue": 480
+    },
+    {
+      "name": "Flat PEN",
+      "id": 23203,
+      "slots": [
+        
+      ],
+      "mainValue": null,
+      "subValue": 9
+    },
+    {
+      "name": "Anomaly Proficiency",
+      "id": 31203,
+      "slots": [
+        4
+      ],
+      "mainValue": 23,
+      "subValue": 9
+    },
+    {
+      "name": "Crit DMG",
+      "id": 21103,
+      "slots": [
+        4
+      ],
+      "mainValue": 1200,
+      "subValue": 480
+    },
+    {
+      "name": "Crit Rate",
+      "id": 20103,
+      "slots": [
+        4
+      ],
+      "mainValue": 600,
+      "subValue": 240
+    },
+    {
+      "name": "Energy Regen",
+      "id": 30502,
+      "slots": [
+        6
+      ],
+      "mainValue": 1500,
+      "subValue": null
+    },
+    {
+      "name": "Impact",
+      "id": 12202,
+      "slots": [
+        6
+      ],
+      "mainValue": 450,
+      "subValue": null
+    },
+    {
+      "name": "Electric",
+      "id": 31803,
+      "slots": [
+        5
+      ],
+      "mainValue": 750,
+      "subValue": null
+    },
+    {
+      "name": "Ether",
+      "id": 31903,
+      "slots": [
+        5
+      ],
+      "mainValue": 750,
+      "subValue": null
+    },
+    {
+      "name": "Fire",
+      "id": 31603,
+      "slots": [
+        5
+      ],
+      "mainValue": 750,
+      "subValue": null
+    },
+    {
+      "name": "Ice",
+      "id": 31703,
+      "slots": [
+        5
+      ],
+      "mainValue": 750,
+      "subValue": null
+    },
+    {
+      "name": "Physical",
+      "id": 31503,
+      "slots": [
+        5
+      ],
+      "mainValue": 750,
+      "subValue": null
+    },
+    {
+      "name": "Wind",
+      "id": 32303,
+      "slots": [
+        5
+      ],
+      "mainValue": 750,
+      "subValue": null
+    },
+    {
+      "name": "PEN Ratio",
+      "id": 23103,
+      "slots": [
+        5
+      ],
+      "mainValue": 600,
+      "subValue": null
+    },
+    {
+      "name": "Anomaly Mastery",
+      "id": 31402,
+      "slots": [
+        6
+      ],
+      "mainValue": 750,
+      "subValue": null
+    }
+  ]
+}
